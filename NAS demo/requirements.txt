@@ -1,0 +1,6 @@
+# Python 3.9 or 3.10. These PyTorch packages use the default pip build.
+numpy==1.26.4
+nni==3.0
+torch==2.0.1
+torchvision==0.15.2
+Pillow==10.4.0
