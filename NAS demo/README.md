@@ -79,6 +79,11 @@ JSON 中包含最高有效评分、网络结构参数、目标类别、类别顺
 - `model.py`、`ops.py`：网络及算子定义。
 - `requirements.txt`：Python 依赖。  
   
-    
+
+## 方法介绍  
+https://openhutb.github.io/.github/tools/nas/
+
 ## 相关的文档  
-https://github.com/microsoft/nni
+https://github.com/microsoft/nni  
+  
+
